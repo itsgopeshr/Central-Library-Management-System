@@ -1,4 +1,4 @@
-# Central-Library-Management-System
+
 # Central Library Management System 📚
 
 A comprehensive, dictionary-based library management system. This project focuses on database manipulation using Python dictionaries, complex algorithmic calculations (like compounding fines), and highly separated, modular file structures.
